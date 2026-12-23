@@ -1,0 +1,38 @@
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+/* 한글이 단어 중간에서 끊기지 않게 */
+body {
+  word-break: keep-all;
+}
+
+/* 현재 보고 있는 섹션의 메뉴 */
+.nav-link[aria-current="true"] {
+  color: #1f5254;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 10px;
+}
+
+/* 스크롤 등장 효과: 자바스크립트가 pending 클래스를 붙인 경우에만 숨긴다 */
+.reveal {
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.reveal.pending {
+  opacity: 0;
+  transform: translateY(24px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal {
+    transition: none;
+  }
+}

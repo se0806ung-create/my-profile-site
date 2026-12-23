@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs><clipPath id="c"><circle cx="128" cy="128" r="128"/></clipPath></defs>
+  <g clip-path="url(#c)">
+    <rect width="256" height="256" fill="#e4eeed"/>
+    <!-- 뒷머리 -->
+    <circle cx="128" cy="104" r="66" fill="#4a3428"/>
+    <!-- 옷 -->
+    <path d="M48 256c4-58 38-86 80-86s76 28 80 86z" fill="#1f5254"/>
+    <path d="M104 173l24 36 24-36c-14-6-34-6-48 0z" fill="#fff"/>
+    <!-- 목과 얼굴 -->
+    <rect x="114" y="146" width="28" height="32" rx="12" fill="#f2c29b"/>
+    <circle cx="76" cy="114" r="10" fill="#f8d0aa"/>
+    <circle cx="180" cy="114" r="10" fill="#f8d0aa"/>
+    <circle cx="128" cy="110" r="52" fill="#f8d0aa"/>
+    <!-- 앞머리 -->
+    <path d="M74 108c-4-42 24-64 56-64 34 0 56 24 52 64-14-6-26-18-32-32-16 20-44 32-76 32z" fill="#4a3428"/>
+    <!-- 안경과 눈 -->
+    <g fill="none" stroke="#222624" stroke-width="3">
+      <circle cx="107" cy="114" r="16"/>
+      <circle cx="149" cy="114" r="16"/>
+      <path d="M123 112q5-4 10 0"/>
+    </g>
+    <circle cx="107" cy="115" r="4" fill="#222624"/>
+    <circle cx="149" cy="115" r="4" fill="#222624"/>
+    <!-- 볼과 입 -->
+    <circle cx="93" cy="136" r="7" fill="#f29a8e" opacity=".6"/>
+    <circle cx="163" cy="136" r="7" fill="#f29a8e" opacity=".6"/>
+    <path d="M113 138q15 15 30 0" fill="none" stroke="#a5523f" stroke-width="4" stroke-linecap="round"/>
+    <!-- 그림책 -->
+    <path d="M72 196q30-10 56 6 26-16 56-6v46q-30-8-56 8-26-16-56-8z" fill="#f4b942"/>
+    <path d="M80 202q26-6 48 8 22-14 48-8v32q-26-4-48 8-22-12-48-8z" fill="#fffdf7"/>
+    <path d="M128 210v32" stroke="#e0d8c4" stroke-width="3"/>
+    <circle cx="74" cy="222" r="11" fill="#f8d0aa"/>
+    <circle cx="182" cy="222" r="11" fill="#f8d0aa"/>
+  </g>
+</svg>
